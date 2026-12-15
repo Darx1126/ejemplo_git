@@ -9,4 +9,4 @@
 
 # Gestionar el proyecto
 - Paso 1: Agregar archivos y carpetas al repo (git add)
-- Paso 2 :
+- Paso 2 : Guardo los archivos selccionados a la rama principal "main / master" (git commit -m "Descripcion_version")
