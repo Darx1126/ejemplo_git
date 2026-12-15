@@ -8,5 +8,5 @@
 - Paso 6 : Selecciono que archivos quiero guardar en el repo,creo el archivo .gitignore(alli escribo los archivos no deseados),incluido subdirectorios y carpetas
 
 # Gestionar el proyecto
-- Paso 1: Agregar archivos y carpetas al repo(git add)
+- Paso 1: Agregar archivos y carpetas al repo (git add)
 - Paso 2 :
